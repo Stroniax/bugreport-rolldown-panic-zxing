@@ -58,3 +58,10 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
 `
 
 setupCounter(document.querySelector<HTMLButtonElement>('#counter')!)
+
+try {
+  await import('@zxing/browser');
+} catch (e) {
+  console.error(e);
+  alert('Error occurred.' + String(e));
+}
